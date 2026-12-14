@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Import Family Wallet — Card Canvas</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #070c0e; color: #f1f5f9; margin: 0; padding: 40px 20px; text-align: center; }
+    .card { max-width: 480px; margin: 0 auto; background: #10191d; border: 1px solid #24353d; border-radius: 20px; padding: 28px; }
+    h1 { margin: 0 0 8px; color: #10b981; }
+    p { color: #94a3b8; line-height: 1.6; }
+    .btn { display: inline-block; margin-top: 16px; background: linear-gradient(90deg, #10b981, #14b8a6); color: #022c22; font-weight: 800; padding: 14px 24px; border-radius: 12px; text-decoration: none; }
+    code { display: block; margin-top: 16px; background: #070c0e; padding: 12px; border-radius: 10px; word-break: break-all; color: #34d399; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Card Canvas</h1>
+    <p>Someone shared their household credit card list with you (card names only — zero card numbers).</p>
+    <a id="openBtn" class="btn" href="#">Open in Card Canvas</a>
+    <p style="font-size:13px; margin-top:18px;">Or copy this code and paste it in <strong>Card Canvas → My Wallet → Import</strong>:</p>
+    <code id="codeBox">No code found</code>
+  </div>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const w = params.get("w") || "";
+    if (w) {
+      document.getElementById("codeBox").textContent = w;
+      const deep = "cardcanvas://import?w=" + encodeURIComponent(w);
+      document.getElementById("openBtn").href = deep;
+    }
+  </script>
+</body>
+</html>

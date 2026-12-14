@@ -1,0 +1,37 @@
+{
+  "updated": "2026-12-14",
+  "quarters": [
+    {
+      "program": "chase_freedom",
+      "quarterKey": "2026-Q4",
+      "label": "Q4 2026 (Oct–Dec)",
+      "categories": ["GROCERIES", "DINING"],
+      "summary": "Grocery Stores (excl. Walmart & Target), Dining & Red Cross",
+      "exclusions": "Excludes Walmart & Target. Up to $1,500 spend after activation."
+    },
+    {
+      "program": "discover_it",
+      "quarterKey": "2026-Q4",
+      "label": "Q4 2026 (Oct–Dec)",
+      "categories": ["DINING", "ENTERTAINMENT", "UTILITIES"],
+      "summary": "Restaurants, Entertainment & Utilities",
+      "exclusions": "Up to $1,500 spend after activation."
+    },
+    {
+      "program": "chase_freedom",
+      "quarterKey": "2027-Q1",
+      "label": "Q1 2027 (Jan–Mar)",
+      "categories": ["GROCERIES", "STREAMING"],
+      "summary": "Grocery Stores (excl. Walmart & Target) & Top Streaming",
+      "exclusions": "Excludes Walmart & Target. Up to $1,500 spend after activation."
+    },
+    {
+      "program": "discover_it",
+      "quarterKey": "2027-Q1",
+      "label": "Q1 2027 (Jan–Mar)",
+      "categories": ["GROCERIES", "HOME_IMPROVEMENT", "DEPARTMENT_STORE"],
+      "summary": "Grocery Stores, Home Improvement & Department Stores",
+      "exclusions": "Excludes Walmart, Target & wholesale clubs. Up to $1,500 after activation."
+    }
+  ]
+}
